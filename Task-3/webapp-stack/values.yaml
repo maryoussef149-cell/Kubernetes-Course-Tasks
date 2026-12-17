@@ -5,6 +5,9 @@ app:
     tag: task3
   title: "hello in MLOPS MENA COMMUNITY"
   env: dev
+  readinessPath: /ready
+  pdb:
+    minAvailable: 1
 
 mysqlWrite:
   replicaCount: 1
